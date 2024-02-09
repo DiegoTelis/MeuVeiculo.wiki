@@ -1,0 +1,1 @@
+Informar o tipo de gastos e seu valor monetário
